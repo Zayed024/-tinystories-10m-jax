@@ -1,0 +1,12 @@
+# data + checkpoints (regenerable / live on HF Hub)
+*.bin
+ckpt/
+*.safetensors
+wandb/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

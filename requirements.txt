@@ -1,0 +1,10 @@
+jax>=0.7
+flax>=0.10
+optax
+orbax-checkpoint
+tokenizers
+datasets
+safetensors
+huggingface_hub
+numpy
+wandb
